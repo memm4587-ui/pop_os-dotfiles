@@ -1,0 +1,17 @@
+theme = Ayu
+
+background-opacity = 0.42
+background-blur-radius = 100
+
+font-family = IDM Plex Mono
+font-style = SemiBold
+font-size = 13
+font-thicken = false
+foreground = #ebdbb2
+
+window-padding-x = 16
+window-padding-y = 12
+window-decoration = false
+
+maximize = false
+
